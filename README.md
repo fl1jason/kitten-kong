@@ -2,7 +2,9 @@
 
 Gatsby, a small grey tabby, climbs the girders for her share of the treats. Voo, a very large tuxedo cat, disagrees.
 
-Open `index.html` in a browser. There is nothing to build or install.
+**Play it: https://fl1jason.github.io/kitten-kong/**
+
+To run it locally, open `index.html` in a browser. There is nothing to build or install.
 
 | Control | Keys |
 | --- | --- |
@@ -30,5 +32,7 @@ The font is Jersey 15, from Google Fonts, under the SIL Open Font License.
 - `node tools/test/win.mjs`: measures how much timing leeway a jump has over each hazard.
 
 ## Deploying
+
+GitHub Pages serves the `main` branch, so every push updates the live game.
 
 `deploy/kittenkong/` is a copy of the game for FTP upload. After any change, copy `index.html`, `style.css`, `js/` and `assets/` over it and rebuild `deploy/kittenkong.zip`.
