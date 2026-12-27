@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kitten Kong</title>
+<meta name="claude:search" content="Kitten Kong, a retro arcade platform game and cat-themed parody of Donkey Kong. Play Gatsby, a small grey tabby, jumping barrels and climbing ladders across four girder stages to reach the cat food stash guarded by Voo, a giant tuxedo cat who throws things. Neon night-city pixel art, keyboard, touch and gamepad controls.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <aside class="gatsby">
+    <h2>Gatsby</h2>
+    <p>Small tabby. Big appetite.</p>
+    <dl>
+      <div><dt><kbd>←</kbd> <kbd>→</kbd></dt><dd>Run</dd></div>
+      <div><dt><kbd>↑</kbd> <kbd>↓</kbd></dt><dd>Climb</dd></div>
+      <div><dt><kbd>Space</kbd></dt><dd>Jump</dd></div>
+      <div><dt><kbd>P</kbd></dt><dd>Pause</dd></div>
+      <div><dt><kbd>M</kbd></dt><dd>Mute</dd></div>
+    </dl>
+    <ul>
+      <li><canvas data-sprite="bone"></canvas>Treat, 200</li>
+      <li><canvas data-sprite="food"></canvas>Cat food, 500</li>
+      <li><canvas data-sprite="star"></canvas>Smash everything</li>
+      <li><canvas data-sprite="oneup"></canvas>Extra life</li>
+    </ul>
+  </aside>
+  <section>
+    <canvas id="game" role="img" aria-label="Kitten Kong game screen"></canvas>
+    <p id="error" role="alert"></p>
+    <div class="bar"><button id="pause" type="button">Pause</button><button id="mute" type="button">Sound on</button></div>
+    <div class="pad">
+      <div class="cross">
+        <button type="button" data-key="up" aria-label="Climb up">▲</button>
+        <button type="button" data-key="left" aria-label="Left">◀</button>
+        <button type="button" data-key="right" aria-label="Right">▶</button>
+        <button type="button" data-key="down" aria-label="Climb down">▼</button>
+      </div>
+      <button type="button" class="jump" data-key="jump">Jump</button>
+    </div>
+  </section>
+  <aside class="voo">
+    <h2>Voo</h2>
+    <p>Guards the stash. Throws whatever is in reach.</p>
+    <ul>
+      <li><canvas data-sprite="barrel"></canvas>Barrels take ladders</li>
+      <li><canvas data-sprite="tin"></canvas>Tins slide fast</li>
+      <li><canvas data-sprite="shoe"></canvas>Shoes hop</li>
+      <li><canvas data-sprite="cushion"></canvas>Run under cushions</li>
+      <li><canvas data-sprite="pot"></canvas>Pots aim at you</li>
+      <li><canvas data-sprite="mouse"></canvas>Mice patrol</li>
+    </ul>
+  </aside>
+</main>
+<script src="js/atlas.js"></script>
+<script src="js/levels.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/art.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
